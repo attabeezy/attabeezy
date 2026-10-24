@@ -15,7 +15,7 @@
 ## Projects
 
 - 🤖 **[agentdataset](https://github.com/attabeezy/agentdataset)** - discover knowledge and orchestrate agents to generate datasets 
-- 📊 **[seqcredit-model](https://github.com/attabeezy/seqcredit-model)** - sequential credit risk modelling for data-constrained environments
+- 📊 **[seqcredit](https://github.com/attabeezy/seqcredit)** - sequential credit risk modelling for data-constrained environments
 - 📱 **[edge-tutor](https://github.com/attabeezy/edge-tutor)** - offline, on-device RAG tutoring assistant for Android
 - 📈 **[risk-engine](https://github.com/attabeezy/risk-engine)** - complete Python implementation of the Risk Engine by Quant Enthusiast
 - 🗞️ **[newsLime](https://github.com/attabeezy/newsLime)** - machine learning news classification using LIME for Explainable AI (XAI)
