@@ -1,6 +1,6 @@
-# Hi, I'm Benjamin 👋
+# Hi, I'm Benjamin
 
-⚙️ **ML Practitioner** | 🧠 **AI Researcher** | 🌐 **Telecom @ KNUST (2026)**
+**ML Practitioner** | **AI Researcher** | **Telecom @ KNUST (2026)**
 
 [![Python](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)](https://www.python.org/users/attabeezy/)
 [![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://share.streamlit.io/user/attabeezy)
@@ -14,16 +14,16 @@
 
 ## Projects
 
-- 🤖 **[agentdataset](https://github.com/attabeezy/agentdataset)** - discover knowledge and orchestrate agents to generate datasets 
-- 📊 **[seqcredit](https://github.com/attabeezy/seqcredit)** - sequential credit risk modelling for data-constrained environments
-- 📱 **[edge-tutor](https://github.com/attabeezy/edge-tutor)** - offline, on-device RAG tutoring assistant for Android
-- 📈 **[risk-engine](https://github.com/attabeezy/risk-engine)** - complete Python implementation of the Risk Engine by Quant Enthusiast
-- 🗞️ **[newsLime](https://github.com/attabeezy/newsLime)** - machine learning news classification using LIME for Explainable AI (XAI)
-- 📄 **[papergo](https://github.com/attabeezy/papergo)** - academic Paper Aggregator for arXiv, Semantic Scholar, and OpenReview
-- 🇬🇭 **[akan-bpe](https://github.com/attabeezy/akan-bpe)** - tokenizer-only Twi experiments for studying the Tokenization Tax
-- 🕹️ **[streamlit-lab](https://github.com/attabeezy/streamlit-lab)** - rapid ML experimentation with Streamlit apps
-- 🔧 **[extensions-lab](https://github.com/attabeezy/extensions-lab)** - utility extensions and tools for Python workflows
-- 📚 **[study-log](https://github.com/attabeezy/study-log)** - tracking my learning journey through books and courses
+- **[agentdataset](https://github.com/attabeezy/agentdataset)** - discover knowledge and orchestrate agents to generate datasets 
+- **[yara-seqcredit](https://github.com/attabeezy/yara-seqcredit)** - sequential credit risk modelling for data-constrained environments
+- **[edge-tutor](https://github.com/attabeezy/edge-tutor)** - offline, on-device RAG tutoring assistant for Android
+- **[risk-engine](https://github.com/attabeezy/risk-engine)** - complete Python implementation of the Risk Engine by Quant Enthusiast
+- **[news-lime](https://github.com/attabeezy/news-lime)** - machine learning news classification using LIME for Explainable AI (XAI)
+- **[papergo](https://github.com/attabeezy/papergo)** - academic Paper Aggregator for arXiv, Semantic Scholar, and OpenReview
+- **[akan-bpe](https://github.com/attabeezy/akan-bpe)** - tokenizer-only Twi experiments for studying the Tokenization Tax
+- **[streamlit-lab](https://github.com/attabeezy/streamlit-lab)** - rapid ML experimentation with Streamlit apps
+- **[extensions-lab](https://github.com/attabeezy/extensions-lab)** - utility extensions and tools for Python workflows
+- **[study-log](https://github.com/attabeezy/study-log)** - tracking my learning journey through books and courses
 
 ## What I'm Doing
 
