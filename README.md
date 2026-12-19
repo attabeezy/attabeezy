@@ -16,7 +16,7 @@
 
 - **[agentdataset](https://github.com/attabeezy/agentdataset)** - discover knowledge and orchestrate agents to generate datasets
 - **[yara-seqcredit](https://github.com/attabeezy/yara-seqcredit)** - sequential credit risk modelling for data-constrained environments
-- **[mansa-mansa](https://github.com/attabeezy/mansa-mansa)** - transaction analytics and evidence for professional SME and micro-credit lending review
+- **[mansa-mansa](https://github.com/attabeezy/mansa-mansa)** - transaction evidence workspace for professional SME and micro-credit review
 - **[ibn-llm](https://github.com/attabeezy/ibn-llm)** - LLM framework for turning plain-English network configuration requests into SDN controller flow rules
 - **[edge-tutor](https://github.com/attabeezy/edge-tutor)** - offline, on-device RAG tutoring assistant for Android
 - **[risk-engine](https://github.com/attabeezy/risk-engine)** - complete Python implementation of the Risk Engine by Quant Enthusiast
