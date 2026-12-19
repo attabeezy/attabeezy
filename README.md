@@ -14,29 +14,18 @@
 
 ## Projects
 
-**[agentdataset](https://github.com/attabeezy/agentdataset)** - discover knowledge and orchestrate agents to generate datasets
-
-**[yara-seqcredit](https://github.com/attabeezy/yara-seqcredit)** - sequential credit risk modelling for data-constrained environments
-
-**[mansa-mansa](https://github.com/attabeezy/mansa-mansa)** - transaction analytics and evidence for professional SME and micro-credit lending review
-
-**[ibn-llm](https://github.com/attabeezy/ibn-llm)** - LLM framework for turning plain-English network configuration requests into SDN controller flow rules
-
-**[edge-tutor](https://github.com/attabeezy/edge-tutor)** - offline, on-device RAG tutoring assistant for Android
-
-**[risk-engine](https://github.com/attabeezy/risk-engine)** - complete Python implementation of the Risk Engine by Quant Enthusiast
-
-**[news-lime](https://github.com/attabeezy/news-lime)** - machine learning news classification using LIME for Explainable AI (XAI)
-
-**[papergo](https://github.com/attabeezy/papergo)** - academic Paper Aggregator for arXiv, Semantic Scholar, and OpenReview
-
-**[akan-bpe](https://github.com/attabeezy/akan-bpe)** - tokenizer-only Twi experiments for studying the Tokenization Tax
-
-**[streamlit-lab](https://github.com/attabeezy/streamlit-lab)** - rapid ML experimentation with Streamlit apps
-
-**[extensions-lab](https://github.com/attabeezy/extensions-lab)** - utility extensions and tools for Python workflows
-
-**[study-log](https://github.com/attabeezy/study-log)** - tracking my learning journey through books and courses
+- **[agentdataset](https://github.com/attabeezy/agentdataset)** - discover knowledge and orchestrate agents to generate datasets
+- **[yara-seqcredit](https://github.com/attabeezy/yara-seqcredit)** - sequential credit risk modelling for data-constrained environments
+- **[mansa-mansa](https://github.com/attabeezy/mansa-mansa)** - transaction analytics and evidence for professional SME and micro-credit lending review
+- **[ibn-llm](https://github.com/attabeezy/ibn-llm)** - LLM framework for turning plain-English network configuration requests into SDN controller flow rules
+- **[edge-tutor](https://github.com/attabeezy/edge-tutor)** - offline, on-device RAG tutoring assistant for Android
+- **[risk-engine](https://github.com/attabeezy/risk-engine)** - complete Python implementation of the Risk Engine by Quant Enthusiast
+- **[news-lime](https://github.com/attabeezy/news-lime)** - machine learning news classification using LIME for Explainable AI (XAI)
+- **[papergo](https://github.com/attabeezy/papergo)** - academic Paper Aggregator for arXiv, Semantic Scholar, and OpenReview
+- **[akan-bpe](https://github.com/attabeezy/akan-bpe)** - tokenizer-only Twi experiments for studying the Tokenization Tax
+- **[streamlit-lab](https://github.com/attabeezy/streamlit-lab)** - rapid ML experimentation with Streamlit apps
+- **[extensions-lab](https://github.com/attabeezy/extensions-lab)** - utility extensions and tools for Python workflows
+- **[study-log](https://github.com/attabeezy/study-log)** - tracking my learning journey through books and courses
 
 ## What I'm Doing
 
