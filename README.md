@@ -39,7 +39,9 @@
 - **[Akan-BPE](https://drive.google.com/file/d/16FX8UZIPOhrTqM0H05kib9lW6E-Croih/view?usp=sharing)** - IEEE ICAST 2026
 - **[STAR-RIS Covert Sensing and Communication](https://drive.google.com/file/d/1dUAWBCmheH0KbYGMzEShaSn65jhRZ8NM/view?usp=sharing)** - IEEE ICAST 2026
 - **[A Tourist Guide to Ethical AI Usage](https://ieeexplore.ieee.org/document/11410581)** - IEEE Potentials, 2026
-- **Under review** - on-device crop disease classification, edge intelligent tutoring, and intent-based networking
+- **On-Device Crop Disease Classification in Ghana** - Deep Learning Indaba 2027 - under review
+- **Edge Intelligent Tutor for On-Device Learning** - Elsevier Applied Soft Computing - under review
+- **LLM-Driven Intent-Based Networking** - IEEE VCC - under review
 - **Preprints** - [market cap forecasting](https://www.researchgate.net/publication/387671507_Market_Capitalization_Forecasting_with_Annuity_Due_Models) and [betting arbitrage](https://www.researchgate.net/publication/387671984_Mathematical_Analysis_of_Multi-Outcome_Sports_Betting_Arbitrage_A_System_of_Equations_Approach)
 
 <details>
