@@ -1,18 +1,15 @@
 # Hi, I'm Benjamin
 
-**ML Practitioner** | **AI Researcher** | **Telecom @ KNUST (2026)**
+**Applied AI Engineer** | **ML Researcher** | **Telecommunications Engineering**
 
 [![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)](https://github.com/attabeezy?tab=repositories&language=python)
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)](https://github.com/attabeezy/news-lime)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/attabeezy)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/attabeezy)
-[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://share.streamlit.io/user/attabeezy)
 [![Android](https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white)](https://github.com/attabeezy/edge-tutor)
-[![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/)
-[![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)](https://gemini.google.com/)
 
-> Working on efficient machine learning — language and sequence models that stay accurate under tight memory, compute, and data budgets. Currently reading *Practical Deep Learning for Coders* ([progress log](https://github.com/attabeezy/study-log)).
+> Working on efficient machine learning — language and sequence models that stay accurate under tight memory, compute, and data budgets.
 
 ## Projects
 
@@ -62,9 +59,10 @@
 
 ## What I'm Doing
 
-- **Building with ML** — applying machine learning to solve domain-specific problems
-- **Exploring AI research** — reading anything and everything AI/ML, from LLMs to Agents
-- **Studying breadth-first** — working through AI/ML, quant finance, and engineering in parallel
+- **Efficient ML** — exploring model compression, quantization, and resource-efficient inference
+- **AI Agents** — building, evaluating, and debugging agentic systems
+- **Applied AI** — developing practical AI applications, particularly for resource-constrained environments
+- **Learning** — reading *Practical Deep Learning for Coders* ([progress log](https://github.com/attabeezy/study-log))
 
 ## Connect
 
@@ -84,7 +82,7 @@
 <details>
 <summary>Random Facts</summary>
 
-- Telecom grad moonlighting into AI/ML
+- Telecom engineer by training, building and researching AI/ML
 - Believe the best models are the ones that actually deploy
 - Drawn to problems where I can make an impact
 - Quant finance is the next rabbit hole, hopefully
