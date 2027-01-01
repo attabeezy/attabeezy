@@ -42,6 +42,7 @@
 - **On-Device Crop Disease Classification in Ghana** - Deep Learning Indaba 2027 - under review
 - **Edge Intelligent Tutor for On-Device Learning** - Elsevier Applied Soft Computing - under review
 - **LLM-Driven Intent-Based Networking** - IEEE VCC - under review
+- **AgentDataset** - AAAI-27 AI4Research workshop - under review
 - **Preprints** - [market cap forecasting](https://www.researchgate.net/publication/387671507_Market_Capitalization_Forecasting_with_Annuity_Due_Models) and [betting arbitrage](https://www.researchgate.net/publication/387671984_Mathematical_Analysis_of_Multi-Outcome_Sports_Betting_Arbitrage_A_System_of_Equations_Approach)
 
 <details>
