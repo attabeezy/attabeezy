@@ -12,70 +12,52 @@
 [![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/)
 [![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)](https://gemini.google.com/)
 
-> I work on efficient machine learning: building language and sequence models that stay accurate and calibrated under tight memory, compute, and data budgets. I study how tokenization, quantization, pruning, and inference-system design change model behavior, and how techniques proven at the extreme edge transfer to larger hardware. Currently reading *Practical Deep Learning for Coders* ([progress log](https://github.com/attabeezy/study-log)).
-
-## Publications
-
-- **[Akan-BPE: Reducing the Tokenization Tax through Regime-Specific Subword Modeling](https://drive.google.com/file/d/16FX8UZIPOhrTqM0H05kib9lW6E-Croih/view?usp=sharing)** - IEEE ICAST 2026, accepted ([code](https://github.com/attabeezy/akan-bpe))
-- **[STAR-RIS-Assisted Integrated Sensing and Covert Communication](https://drive.google.com/file/d/1dUAWBCmheH0KbYGMzEShaSn65jhRZ8NM/view?usp=sharing)** - IEEE ICAST 2026, accepted
-- **[A Tourist Guide to Ethical Artificial Intelligence Usage](https://ieeexplore.ieee.org/document/11410581)** - IEEE Potentials Magazine, 2026
-- **On-Device Crop Disease Classification in Ghana via Dynamic-Range Quantization and Calibrated Abstention** - Deep Learning Indaba 2027, under review
-- **Edge Intelligent Tutor for On-Device Learning** - Elsevier Applied Soft Computing, under review
-- **LLM-Driven Intent-Based Networking: Formal Conflict Detection over SDN Controllers** - IEEE VCC, under review ([code](https://github.com/attabeezy/ibn-llm))
-- **[Market Capitalization Forecasting with Annuity Due Models](https://www.researchgate.net/publication/387671507_Market_Capitalization_Forecasting_with_Annuity_Due_Models)** - ResearchGate preprint, 2023
-- **[Mathematical Analysis of Multi-Outcome Arbitrage: A System of Equations Approach](https://www.researchgate.net/publication/387671984_Mathematical_Analysis_of_Multi-Outcome_Sports_Betting_Arbitrage_A_System_of_Equations_Approach)** - ResearchGate preprint, 2023
-
-## Experience
-
-- **Predoctoral Research Fellow**, Fatima Institute for Global AI Research (Dec 2026 – Present) - designing benchmarks to test whether LLMs can budget computation and judge when to self-improve
-- **Research and Teaching Assistant**, KNUST (Oct 2026 – Present) - faculty research in machine learning and communication systems, and teaching in five courses
-- **Research Associate**, Young Africans Research Academy (Oct 2026 – Present) - previously Research Fellow (May 2025 – Sep 2026), 1 of 10 chosen from 600+ applicants
-- **Research Engineer (Contract)**, Santana AI (Oct – Nov 2026) - built a six-stage evidence-based reporting backend with claim-to-source traceability
-- **Research Intern**, Virtual InfoSec Africa Cybersecurity Lab, KNUST (Sep – Oct 2024 & 2025) - vulnerability assessments and penetration tests
+> Working on efficient machine learning — language and sequence models that stay accurate under tight memory, compute, and data budgets. Currently reading *Practical Deep Learning for Coders* ([progress log](https://github.com/attabeezy/study-log)).
 
 ## Projects
 
-### Research
+**Research**
 
-- **[yara-seqcredit](https://github.com/attabeezy/yara-seqcredit)** - contrastive pretraining for label-efficient default prediction from transaction histories
-- **[akan-bpe](https://github.com/attabeezy/akan-bpe)** - specialized BPE tokenizers for Akan (Twi) that reduce the Tokenization Tax
-- **[ibn-llm](https://github.com/attabeezy/ibn-llm)** - offline pairwise analysis of SDN flow rules across Ryu, ONOS, OpenDaylight, and Floodlight
-- **[agent-patterns](https://github.com/attabeezy/agent-patterns)** - Claude agent patterns, each measured with and without the pattern
+- **[yara-seqcredit](https://github.com/attabeezy/yara-seqcredit)** - label-efficient default prediction from transaction histories
+- **[akan-bpe](https://github.com/attabeezy/akan-bpe)** - BPE tokenizers for Akan that reduce the Tokenization Tax
+- **[ibn-llm](https://github.com/attabeezy/ibn-llm)** - conflict analysis for SDN flow rules
+- **[agent-patterns](https://github.com/attabeezy/agent-patterns)** - measured Claude agent patterns
 
-### Applied ML
+**Applied ML**
 
 - **[edge-tutor](https://github.com/attabeezy/edge-tutor)** - offline, on-device RAG tutoring assistant for Android
-- **[crop-guard](https://github.com/attabeezy/crop-guard)** - offline-first Android screening tool for crop leaf conditions
-- **[agentdataset](https://github.com/attabeezy/agentdataset)** - discover knowledge and orchestrate agents to generate datasets
-- **[mansa-mansa](https://github.com/attabeezy/mansa-mansa)** - transaction evidence workspace for professional SME and micro-credit review
-- **[news-lime](https://github.com/attabeezy/news-lime)** - explainable fake news detection using LIME
+- **[agentdataset](https://github.com/attabeezy/agentdataset)** - agent-driven synthetic dataset generation
+- **[mansa-mansa](https://github.com/attabeezy/mansa-mansa)** - transaction evidence workspace for micro-credit review
+- **[news-lime](https://github.com/attabeezy/news-lime)** - explainable fake news detection with LIME
 
-### Developer Tools
+**Tools**
 
-- **[agent-run](https://github.com/attabeezy/agent-run)** - diagnose recorded Claude Agent SDK runs and check whether a fix worked
-- **[mnn-cli](https://github.com/attabeezy/mnn-cli)** - build MNN, convert and benchmark LLMs, and package them for Android
-- **[otc-kit](https://github.com/attabeezy/otc-kit)** - move OpenAI-style calls to the Claude Messages API and measure whether behaviour held
+- **[agent-run](https://github.com/attabeezy/agent-run)** - diagnose Claude agent runs and verify fixes
+- **[mnn-cli](https://github.com/attabeezy/mnn-cli)** - convert, benchmark, and package LLMs for Android
+- **[risk-engine](https://github.com/attabeezy/risk-engine)** - options pricing and portfolio risk in Python
 
-### Other
+## Publications
 
-- **[risk-engine](https://github.com/attabeezy/risk-engine)** - pure Python options pricing, Greeks, and portfolio risk platform
-- **[papergo](https://github.com/attabeezy/papergo)** - Android academic paper aggregator for arXiv and Semantic Scholar
-- **[streamlit-lab](https://github.com/attabeezy/streamlit-lab)** - rapid ML experimentation with Streamlit apps
-- **[extensions-lab](https://github.com/attabeezy/extensions-lab)** - lightweight browser extensions and experiments
-- **[study-log](https://github.com/attabeezy/study-log)** - tracking my learning journey through books and courses
+- **[Akan-BPE](https://drive.google.com/file/d/16FX8UZIPOhrTqM0H05kib9lW6E-Croih/view?usp=sharing)** - IEEE ICAST 2026
+- **[STAR-RIS Covert Sensing and Communication](https://drive.google.com/file/d/1dUAWBCmheH0KbYGMzEShaSn65jhRZ8NM/view?usp=sharing)** - IEEE ICAST 2026
+- **[A Tourist Guide to Ethical AI Usage](https://ieeexplore.ieee.org/document/11410581)** - IEEE Potentials, 2026
+- **Under review** - on-device crop disease classification, edge intelligent tutoring, and intent-based networking
+- **Preprints** - [market cap forecasting](https://www.researchgate.net/publication/387671507_Market_Capitalization_Forecasting_with_Annuity_Due_Models) and [betting arbitrage](https://www.researchgate.net/publication/387671984_Mathematical_Analysis_of_Multi-Outcome_Sports_Betting_Arbitrage_A_System_of_Equations_Approach)
 
-## Education
+<details>
+<summary>Experience & Leadership</summary>
 
-- **BSc Telecommunication Engineering**, Kwame Nkrumah University of Science and Technology (2023 – 2026) - thesis: edge intelligent tutor for on-device learning
+- **Predoctoral Research Fellow** - Fatima Institute for Global AI Research (2026 – Present)
+- **Research and Teaching Assistant** - KNUST (2026 – Present)
+- **Research Associate, previously Fellow** - Young Africans Research Academy (2025 – Present)
+- **Research Engineer (Contract)** - Santana AI (2026)
+- **Research Intern** - Virtual InfoSec Africa Cybersecurity Lab (2024, 2025)
+- **Chair** - IEEE KNUST ComSoc Student Branch (2026 – Present)
+- **Programs & Operations Lead** - STEMx Ghana (2025 – Present)
+- **Co-Founder** - Claude Builder Club @ KNUST, and Claude Campus Ambassador (2026)
+- **Deputy Chair, Trade & Tech** - Ghana Engineering Students Association (2025 – 2026)
 
-## Leadership & Service
-
-- **Chair**, IEEE KNUST ComSoc Student Branch (Sep 2026 – Present) - previously Treasurer; raised $15,000 in external sponsorship
-- **Programs & Operations Lead**, STEMx Ghana (Oct 2025 – Present) - STEM education programs for students across Ghana
-- **Co-Founder & Co-President**, Claude Builder Club @ KNUST (Jan – Sep 2026) - technical and non-technical workshops in partnership with Anthropic
-- **Claude Campus Ambassador (Contract)**, Anthropic – KNUST (Jan – Sep 2026)
-- **Trade & Tech Committee Deputy Chair**, Ghana Engineering Students Association (Sep 2025 – Sep 2026) - Lead Tutor of the GESA Digital School
-- **2× NASA Space Apps Award**
+</details>
 
 ## What I'm Doing
 
