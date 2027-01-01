@@ -34,6 +34,7 @@
 
 - **[agent-run](https://github.com/attabeezy/agent-run)** - diagnose Claude agent runs and verify fixes
 - **[mnn-cli](https://github.com/attabeezy/mnn-cli)** - convert, benchmark, and package LLMs for Android
+- **[otc-kit](https://github.com/attabeezy/otc-kit)** - migrate OpenAI-style calls to Claude and measure behaviour
 - **[risk-engine](https://github.com/attabeezy/risk-engine)** - options pricing and portfolio risk in Python
 
 ## Publications
